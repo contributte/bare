@@ -19,8 +19,8 @@
     "php": ">=8.0"
   },
   "require-dev": {
+    "contributte/qa": "^0.3.0 || ^0.4.0",
     "ninjify/nunjuck": "^0.4",
-    "ninjify/qa": "^0.12",
     "phpstan/phpstan": "^1.0",
     "phpstan/phpstan-deprecation-rules": "^1.0",
     "phpstan/phpstan-nette": "^1.0",
